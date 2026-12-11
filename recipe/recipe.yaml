@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: boxsdk
-  version: "10.21.0"
+  version: "10.22.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/boxsdk-${{ version }}.tar.gz
-  sha256: f991034f2a209efa40076fc2896a79dde2f22a583fac04173be5c75dc0d1078d
+  sha256: 13b9808e28366ed604e4698d052962c877e6d135b70a5ea35f5296d5ce5245ed
 
 build:
   number: 0
